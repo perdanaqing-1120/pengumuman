@@ -429,7 +429,7 @@ function buildLolosCard(p) {
         <span class="material-icons-round" style="font-size:1rem;">verified</span>
         <span>HASIL RESMI SELEKSI</span>
       </div>
-      <h2 class="status-head">SELAMAT ANDA DINYATAKAN<br/>LOLOS SELEKSI MENJADI PENGURUS MPK PERIODE 2026-2027</h2>
+      <h2 class="status-head">SELAMAT ANDA DINYATAKAN<br/>LOLOS SELEKSI MENJADI PENGURUS OSIS PERIODE 2026-2027</h2>
       <hr class="hasil-divider" />
       <h3 class="nama-peserta-prominent">${escapeHtml(p.nama)}</h3>
       <div class="nisn-badge-prominent">NISN: <strong>${escapeHtml(p.nisn)}</strong></div>
@@ -441,7 +441,7 @@ function buildLolosCard(p) {
       : ''
     }
       <p class="pesan-akhir">
-        Selamat kepada yang dinyatakan diterima sebagai Pengurus MPK Periode 2026-2027<br/>
+        Selamat kepada yang dinyatakan diterima sebagai Pengurus OSIS Periode 2026-2027<br/>
         Semoga dapat menjalankan tugas dan diberikan keikhlasan serta kesabaran dalam melaksanakan setiap program kerja. 
       </p>
       <div class="wa-group-container">
@@ -449,7 +449,7 @@ function buildLolosCard(p) {
           <i class="fa-brands fa-whatsapp"></i>
           <span>Gabung Grup WhatsApp</span>
         </a>
-        <p class="wa-group-subtext">Silahkan segera bergabung ke grup koordinasi resmi Calon Pengurus MPK 26-27</p>
+        <p class="wa-group-subtext">Silahkan segera bergabung ke grup koordinasi resmi Calon Pengurus OSIS 26-27</p>
       </div>
     </div>`;
 }
@@ -463,7 +463,7 @@ function buildTidakCard(p) {
         <span class="material-icons-round" style="font-size:1rem;">info</span>
         <span>HASIL RESMI SELEKSI</span>
       </div>
-      <h2 class="status-head">MOHON MAAF, ANDA<br/>BELUM LOLOS MENJADI PENGURUS MPK PERIODE 2026-2027</h2>
+      <h2 class="status-head">MOHON MAAF, ANDA<br/>BELUM LOLOS MENJADI PENGURUS OSIS PERIODE 2026-2027</h2>
       <hr class="hasil-divider" />
       <h3 class="nama-peserta-prominent">${escapeHtml(p.nama)}</h3>
       <div class="nisn-badge-prominent">NISN: <strong>${escapeHtml(p.nisn)}</strong></div>
